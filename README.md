@@ -1,0 +1,2 @@
+# image-classification-for-different-objects-using-self-made-CNN
+A deep learning project that uses a custom-built Convolutional Neural Network (CNN) to classify different objects from images. The model is trained from scratch to learn visual features and patterns through convolutional layers, pooling, and feature extraction, demonstrating the practical application of CNNs in multi-class image classification.
